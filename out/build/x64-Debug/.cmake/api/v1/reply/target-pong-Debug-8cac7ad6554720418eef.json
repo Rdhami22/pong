@@ -111,15 +111,15 @@
 	[
 		{
 			"backtrace" : 3,
-			"id" : "sfml-graphics::@05826a7f30b7c69d94d4"
-		},
-		{
-			"backtrace" : 3,
 			"id" : "sfml-system::@a0857d3fa2d27435d485"
 		},
 		{
 			"backtrace" : 3,
 			"id" : "sfml-window::@662453be02e81ddd067b"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "sfml-graphics::@05826a7f30b7c69d94d4"
 		}
 	],
 	"id" : "pong::@6890427a1f51a3e7e1df",
